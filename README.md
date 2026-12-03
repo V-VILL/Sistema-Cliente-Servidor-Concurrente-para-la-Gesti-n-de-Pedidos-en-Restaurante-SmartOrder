@@ -1,6 +1,5 @@
 # Sistema-Cliente-Servidor-Concurrente-para-la-Gesti-n-de-Pedidos-en-Restaurante-SmartOrder
 
-<<<<<<< HEAD
-Listo para entrega #2
+Listo para entrega final 03/12/2026!
 
 
